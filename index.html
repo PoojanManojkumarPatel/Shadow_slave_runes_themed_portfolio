@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Your Name] — Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=JetBrains+Mono:ital,wght@0,300;0,400;0,700;1,300&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND VOID -->
+  <div class="void-bg">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="void-center" cx="50%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#1a0f2e" stop-opacity="0.4"/>
+          <stop offset="100%" stop-color="#04040a" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="glow-filter">
+          <feGaussianBlur stdDeviation="3" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <rect width="1440" height="900" fill="url(#void-center)"/>
+      <g stroke="rgba(201,168,76,0.04)" stroke-width="1">
+        <line x1="0" y1="300" x2="1440" y2="300"/>
+        <line x1="0" y1="600" x2="1440" y2="600"/>
+        <line x1="360" y1="0" x2="360" y2="900"/>
+        <line x1="720" y1="0" x2="720" y2="900"/>
+        <line x1="1080" y1="0" x2="1080" y2="900"/>
+      </g>
+      <g stroke="rgba(201,168,76,0.08)" stroke-width="1" fill="none">
+        <path d="M60,60 L60,30 L90,30"/>
+        <path d="M1380,60 L1380,30 L1350,30"/>
+        <path d="M60,840 L60,870 L90,870"/>
+        <path d="M1380,840 L1380,870 L1350,870"/>
+      </g>
+      <g fill="rgba(201,168,76,0.15)" filter="url(#glow-filter)">
+        <circle cx="200"  cy="200" r="1.5"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="4s"   repeatCount="indefinite"/></circle>
+        <circle cx="800"  cy="150" r="1">  <animate attributeName="opacity" values="0.3;1;0.3"   dur="3s"   repeatCount="indefinite" begin="1s"/></circle>
+        <circle cx="1200" cy="350" r="2">  <animate attributeName="opacity" values="0.1;0.6;0.1" dur="5s"   repeatCount="indefinite" begin="2s"/></circle>
+        <circle cx="400"  cy="700" r="1.5"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite" begin="0.5s"/></circle>
+        <circle cx="1000" cy="600" r="1">  <animate attributeName="opacity" values="0.1;0.7;0.1" dur="4.5s" repeatCount="indefinite" begin="1.5s"/></circle>
+        <circle cx="650"  cy="450" r="2">  <animate attributeName="opacity" values="0.3;1;0.3"   dur="6s"   repeatCount="indefinite" begin="2.5s"/></circle>
+        <circle cx="100"  cy="500" r="1">  <animate attributeName="opacity" values="0.1;0.5;0.1" dur="7s"   repeatCount="indefinite" begin="0.8s"/></circle>
+        <circle cx="1350" cy="700" r="1.5"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4s"   repeatCount="indefinite" begin="3s"/></circle>
+      </g>
+    </svg>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-sigil">X<span>.</span>X</a>
+    <ul class="nav-links">
+      <li><a href="#about"      data-rune="ᚨᛒ">About</a></li>
+      <li><a href="#projects"   data-rune="ᛈᚱ">Projects</a></li>
+      <li><a href="#skills"     data-rune="ᛊᚲ">Skills</a></li>
+      <li><a href="#experience" data-rune="ᛖᛉ">Experience</a></li>
+      <li><a href="#contact"    data-rune="ᚲᛟ">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero">
+    <div class="hero-rune-ring"></div>
+    <div class="hero-rune-ring"></div>
+    <div class="hero-rune-ring"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">ᛈᚢᚨᛚ — [Your Role] — [Your Location]</p>
+      <h1 class="hero-name">
+        <span class="accent">[First</span><br>Name]
+      </h1>
+      <p class="hero-title">[Role 1] &nbsp;/&nbsp; [Role 2] &nbsp;/&nbsp; [Role 3]</p>
+
+      <div class="hero-divider">
+        <span class="rune-glyph">◈</span>
+      </div>
+
+      <p class="hero-tagline">
+        [Your personal tagline or brief value statement.]
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary"><span>View My Work</span></a>
+        <a href="#contact"  class="btn-secondary"><span>Get In Touch</span></a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Ascend</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about">
+    <div class="floating-rune" style="top: 10%; right: 5%; animation-delay: -5s;">ᚨ</div>
+    <div class="section-inner">
+
+      <div class="section-header reveal">
+        <div class="section-num">01</div>
+        <div class="section-title-wrap">
+          <div class="section-label">Rank: Ascended</div>
+          <h2 class="section-title">About <span class="gold">Me</span></h2>
+        </div>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-sigil-card reveal">
+          <div class="sigil-frame">
+            <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="110" r="100" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="1"/>
+              <circle cx="110" cy="110" r="85"  fill="none" stroke="rgba(201,168,76,0.1)"  stroke-width="1"/>
+              <g fill="rgba(201,168,76,0.5)">
+                <rect x="108" y="8"   width="4" height="10" rx="1"/>
+                <rect x="108" y="202" width="4" height="10" rx="1"/>
+                <rect x="8"   y="108" width="10" height="4" rx="1"/>
+                <rect x="202" y="108" width="10" height="4" rx="1"/>
+                <rect x="47"  y="22"  width="4" height="8" rx="1" transform="rotate(45 49 26)"/>
+                <rect x="163" y="185" width="4" height="8" rx="1" transform="rotate(45 165 189)"/>
+                <rect x="22"  y="163" width="8" height="4" rx="1" transform="rotate(45 26 165)"/>
+                <rect x="185" y="47"  width="8" height="4" rx="1" transform="rotate(45 189 49)"/>
+              </g>
+              <polygon points="110,30 190,165 30,165"  fill="none" stroke="rgba(201,168,76,0.12)" stroke-width="1"/>
+              <polygon points="110,190 30,55 190,55"   fill="none" stroke="rgba(201,168,76,0.08)" stroke-width="1"/>
+              <circle cx="110" cy="110" r="55" fill="rgba(201,168,76,0.04)"/>
+              <circle cx="110" cy="110" r="40" fill="rgba(201,168,76,0.06)"/>
+              <circle cx="110" cy="110" r="95" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="0.5" stroke-dasharray="8 12">
+                <animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="30s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="110" cy="110" r="78" fill="none" stroke="rgba(201,168,76,0.2)" stroke-width="0.5" stroke-dasharray="5 20">
+                <animateTransform attributeName="transform" type="rotate" from="360 110 110" to="0 110 110" dur="20s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+            <div class="sigil-initials">XX</div>
+          </div>
+
+          <div class="about-status">
+            <span class="status-dot"></span>[Your Status, e.g. Open to Opportunities]
+          </div>
+
+          <div class="about-traits">
+            <span class="trait-tag">[City]</span>
+            <span class="trait-tag">[Specialty]</span>
+            <span class="trait-tag">[Level]</span>
+            <span class="trait-tag">[Title]</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="reveal">
+            <strong>Hey — I'm [Name].</strong> [1–2 sentences introducing your background and what you do. e.g. "A recent graduate in Computer Science from [University], passionate about building backend systems that scale."]
+          </p>
+          <p class="reveal reveal-delay-1">
+            [Paragraph 2 — talk about your journey, work ethic, or what makes your path unique.]
+          </p>
+          <p class="reveal reveal-delay-2">
+            [Paragraph 3 — highlight 2–3 standout projects or achievements. What drives you technically?]
+          </p>
+          <p class="reveal reveal-delay-3">
+            [Paragraph 4 — brief personal touch. Hobbies, interests, what you do outside of work.]
+          </p>
+
+          <div class="about-stats reveal reveal-delay-4">
+            <div class="stat-box">
+              <div class="stat-num">[N]+</div>
+              <div class="stat-label">[Stat Label]</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">[N]+</div>
+              <div class="stat-label">[Stat Label]</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">∞</div>
+              <div class="stat-label">Curiosity</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section id="projects">
+    <div class="floating-rune" style="bottom: 15%; left: 3%; animation-delay: -8s; font-size: 10rem;">ᛈ</div>
+    <div class="section-inner">
+
+      <div class="section-header reveal">
+        <div class="section-num">02</div>
+        <div class="section-title-wrap">
+          <div class="section-label">Echoes</div>
+          <h2 class="section-title">My <span class="gold">Projects</span></h2>
+        </div>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- 001 FEATURED PROJECT -->
+        <div class="project-card featured reveal">
+          <div>
+            <div class="project-number">// 001 — FEATURED</div>
+            <div class="project-name">[Featured Project Name]</div>
+            <div class="project-type">[Category] · [Sub-category]</div>
+            <p class="project-desc">
+              [2–4 sentence description of your featured project. What problem does it solve? What makes it technically interesting? What did you learn or build?]
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">[Tech 1]</span>
+              <span class="stack-tag">[Tech 2]</span>
+              <span class="stack-tag">[Tech 3]</span>
+              <span class="stack-tag">[Tech 4]</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" class="project-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-rune">
+            <svg viewBox="0 0 200 200" width="180" height="180" xmlns="http://www.w3.org/2000/svg" opacity="0.5">
+              <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+              <path d="M100,15 L185,145 L15,145 Z" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="1"/>
+              <path d="M100,185 L15,55 L185,55 Z" fill="none" stroke="rgba(201,168,76,0.1)"  stroke-width="1"/>
+              <text x="100" y="115" text-anchor="middle" font-family="Cinzel, serif" font-size="52" font-weight="900" fill="rgba(201,168,76,0.4)">ᚹ</text>
+              <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="0.5" stroke-dasharray="6 10">
+                <animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="25s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 002 -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-number">// 002</div>
+          <div class="project-name">[Project Name]</div>
+          <div class="project-type">[Category] · [Sub-category]</div>
+          <p class="project-desc">
+            [Project description — what it is, what you built, what makes it notable.]
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">[Tech 1]</span>
+            <span class="stack-tag">[Tech 2]</span>
+            <span class="stack-tag">[Tech 3]</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- 003 -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-number">// 003</div>
+          <div class="project-name">[Project Name]</div>
+          <div class="project-type">[Category] · [Sub-category]</div>
+          <p class="project-desc">
+            [Project description — what it is, what you built, what makes it notable.]
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">[Tech 1]</span>
+            <span class="stack-tag">[Tech 2]</span>
+            <span class="stack-tag">[Tech 3]</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- 004 -->
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-number">// 004</div>
+          <div class="project-name">[Project Name]</div>
+          <div class="project-type">[Category] · [Sub-category]</div>
+          <p class="project-desc">
+            [Project description — what it is, what you built, what makes it notable.]
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">[Tech 1]</span>
+            <span class="stack-tag">[Tech 2]</span>
+            <span class="stack-tag">[Tech 3]</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- 005 -->
+        <div class="project-card reveal">
+          <div class="project-number">// 005</div>
+          <div class="project-name">[Project Name]</div>
+          <div class="project-type">[Category] · [Sub-category]</div>
+          <p class="project-desc">
+            [Project description — what it is, what you built, what makes it notable.]
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">[Tech 1]</span>
+            <span class="stack-tag">[Tech 2]</span>
+            <span class="stack-tag">[Tech 3]</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- 006 -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-number">// 006</div>
+          <div class="project-name">[Project Name]</div>
+          <div class="project-type">[Category] · [Sub-category]</div>
+          <p class="project-desc">
+            [Project description — what it is, what you built, what makes it notable.]
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">[Tech 1]</span>
+            <span class="stack-tag">[Tech 2]</span>
+            <span class="stack-tag">[Tech 3]</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section id="skills">
+    <div class="section-inner">
+
+      <div class="section-header reveal">
+        <div class="section-num">03</div>
+        <div class="section-title-wrap">
+          <div class="section-label">Memories</div>
+          <h2 class="section-title">My <span class="gold">Skills</span></h2>
+        </div>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">⌥ Languages</div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Language]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Language]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Language]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Language]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Language]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="60"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-1">
+          <div class="skill-cat-title">⌘ Frameworks &amp; Tools</div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Framework/Tool]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Framework/Tool]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Framework/Tool]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="68"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Framework/Tool]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Framework/Tool]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="55"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-2">
+          <div class="skill-cat-title">◈ Concepts &amp; Craft</div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Concept]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Concept]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Concept]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Concept]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-row"><span class="skill-name">[Concept]</span><span class="skill-level">[Level]</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+  <section id="experience">
+    <div class="floating-rune" style="top: 20%; right: 2%; animation-delay: -12s; font-size: 9rem;">ᛖ</div>
+    <div class="section-inner">
+
+      <div class="section-header reveal">
+        <div class="section-num">04</div>
+        <div class="section-title-wrap">
+          <div class="section-label">Chronicle</div>
+          <h2 class="section-title">My <span class="gold">Journey</span></h2>
+        </div>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Entry 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">[Month Year] — [Month Year]</div>
+          <div class="timeline-role">[Job Title]</div>
+          <div class="timeline-org">[Company Name] · [City, Country]</div>
+          <p class="timeline-desc">
+            [2–4 sentence description of your responsibilities and achievements. Include metrics if you have them — e.g. "Improved API response time by X%", "Served N+ users".]
+          </p>
+          <div class="timeline-tags">
+            <span class="timeline-tag">[Tech 1]</span>
+            <span class="timeline-tag">[Tech 2]</span>
+            <span class="timeline-tag">[Tech 3]</span>
+          </div>
+        </div>
+
+        <!-- Entry 2 -->
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">[Month Year] — [Month Year]</div>
+          <div class="timeline-role">[Degree / Course Name]</div>
+          <div class="timeline-org">[University Name] · [City, Country]</div>
+          <p class="timeline-desc">
+            [Description of your studies — major, minor, notable coursework, projects completed during this period, any awards or roles held.]
+          </p>
+          <div class="timeline-tags">
+            <span class="timeline-tag">[Subject 1]</span>
+            <span class="timeline-tag">[Subject 2]</span>
+            <span class="timeline-tag">[Tech 1]</span>
+          </div>
+        </div>
+
+        <!-- Entry 3 -->
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">[Month Year] — [Month Year / Present]</div>
+          <div class="timeline-role">[Job Title]</div>
+          <div class="timeline-org">[Company Name] · [City, Country]</div>
+          <p class="timeline-desc">
+            [Description of role and what you gained from it — even non-technical experience is worth including if it built relevant skills.]
+          </p>
+          <div class="timeline-tags">
+            <span class="timeline-tag">[Skill 1]</span>
+            <span class="timeline-tag">[Skill 2]</span>
+            <span class="timeline-tag">[Skill 3]</span>
+          </div>
+        </div>
+
+        <!-- Entry 4 (optional — duplicate or remove as needed) -->
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">[Month Year] — [Month Year]</div>
+          <div class="timeline-role">[Job Title]</div>
+          <div class="timeline-org">[Company Name] · [City, Country]</div>
+          <p class="timeline-desc">
+            [Description of role and what you gained from it.]
+          </p>
+          <div class="timeline-tags">
+            <span class="timeline-tag">[Skill 1]</span>
+            <span class="timeline-tag">[Skill 2]</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-rune reveal">ᚲ</div>
+      <h2 class="contact-heading reveal">
+        Let's <span class="gold">Connect</span>
+      </h2>
+      <p class="contact-sub reveal">
+        Whether you have a role, a project, or just want to talk — the void is always listening.
+      </p>
+
+      <a href="mailto:your@email.com" class="contact-email reveal">your@email.com</a>
+
+      <div class="contact-links reveal">
+        <a href="#" target="_blank" class="contact-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="#" target="_blank" class="contact-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </a>
+        <a href="/resume.pdf" class="contact-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      <span class="gold">ᚈ</span> &nbsp;
+      [Your Name] · [City, Country] · Built in the void &nbsp;
+      <span class="gold">ᚈ</span>
+    </p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
